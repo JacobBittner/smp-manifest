@@ -1,0 +1,101 @@
+{
+  "formatVersion": 1,
+  "motd": "Season 3 is live — welcome back!",
+  "servers": [
+    {
+      "id": "summer-smp",
+      "name": "Summer SMP",
+      "tagline": "The chill one. Build stuff, no pressure.",
+      "address": "play.example-truenas.net:25565",
+      "mcVersion": "1.21.1",
+      "loader": "fabric",
+      "color": "#3ECF6E",
+      "overridesUrl": "http://YOUR-TRUENAS-IP:8080/packs/summer-smp/overrides.zip",
+      "requiredMods": [
+        {
+          "name": "Fabric API",
+          "modrinth": "P7dR8mSH"
+        }
+      ],
+      "optionalMods": [
+        {
+          "name": "Sodium",
+          "modrinth": "AANobbMI",
+          "description": "Big FPS boost",
+          "default": true
+        },
+        {
+          "name": "Iris Shaders",
+          "modrinth": "YL57xq9U",
+          "description": "Shader support"
+        },
+        {
+          "name": "Mod Menu",
+          "modrinth": "mOgUt4GM",
+          "description": "In-game mod settings screen",
+          "default": true
+        },
+        {
+          "name": "AppleSkin",
+          "modrinth": "EsAfCjCV",
+          "description": "Shows hunger/saturation"
+        }
+      ],
+      "choiceGroups": [
+        {
+          "id": "map",
+          "name": "Map mod",
+          "description": "Pick whichever minimap you like — or none.",
+          "default": "Xaero's Minimap",
+          "allowNone": true,
+          "choices": [
+            {
+              "name": "Xaero's Minimap",
+              "modrinth": "1bokaNcj"
+            },
+            {
+              "name": "JourneyMap",
+              "modrinth": "lfHFW1mp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anarchy-lite",
+      "name": "Anarchy Lite",
+      "tagline": "PvP season. Mod list is enforced.",
+      "address": "pvp.example-truenas.net:25565",
+      "mcVersion": "1.21.1",
+      "loader": "fabric",
+      "color": "#F0625D",
+      "protection": {
+        "enforced": true,
+        "note": "PvP server: the launcher enforces this exact mod list and removes anything unlisted before each launch. Server-side anti-cheat is also running."
+      },
+      "requiredMods": [
+        {
+          "name": "Fabric API",
+          "modrinth": "P7dR8mSH",
+          "locked": true
+        },
+        {
+          "name": "SMP Verify (our handshake mod)",
+          "url": "http://YOUR-TRUENAS-IP:8080/mods/smp-verify-1.0.0.jar",
+          "fileName": "smp-verify-1.0.0.jar",
+          "sha1": "PUT-REAL-SHA1-HERE",
+          "locked": true
+        }
+      ],
+      "optionalMods": [
+        {
+          "name": "Sodium",
+          "modrinth": "AANobbMI",
+          "description": "Big FPS boost",
+          "default": true
+        }
+      ],
+      "choiceGroups": []
+    }
+  ]
+}
